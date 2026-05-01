@@ -1,0 +1,6 @@
+{
+  "name": "Kinematic Learner",
+  "description": "An interactive study app to learn about basic kinematics, speed, velocity, vectors, and units from notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
